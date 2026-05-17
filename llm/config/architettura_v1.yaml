@@ -1,0 +1,25 @@
+models:
+  embedding: "BAAI/bge-m3"
+  generation: "qwen2.5:7b"
+
+runtime:
+  ollama_base_url: "http://localhost:11434"
+  request_timeout_seconds: 300
+
+retrieval:
+  lexical_top_k: 8
+  vector_top_k: 8
+  final_top_k: 6
+  lexical_weight: 0.6
+  vector_weight: 0.4
+
+chunking:
+  strategy: "heading"
+  max_chars_per_chunk: 2500
+  overlap_chars: 150
+
+paths:
+  corpus_roots:
+    - "afu"
+    - "releases"
+    - "decisions"
